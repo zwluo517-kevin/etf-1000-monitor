@@ -1,0 +1,4 @@
+streamlit>=1.40,<2.0
+akshare>=1.16.0
+pandas>=2.0
+plotly>=5.20
